@@ -26,6 +26,11 @@
   a.btn { display:inline-block; border:2px solid var(--g); padding:8px 16px; margin:6px 8px 6px 0; text-decoration:none; }
   a.btn:hover { background:var(--g); color:var(--bg); text-shadow:none; }
   .honor { color:var(--amber); font-size:20px; margin-top:8px; border-top:1px dashed var(--dim); padding-top:8px; letter-spacing:1px; }
+  .h3 { color:var(--amber); font-size:26px; font-weight:normal; margin:22px 0 6px; }
+  .steps { margin:0 0 8px; padding-left:28px; }
+  .steps li { margin:4px 0; }
+  .small { color:var(--dim); font-size:19px; }
+  .dimtxt { color:var(--dim); }
   .note { color:var(--dim); font-size:18px; }
   .quote { color:var(--amber); font-size:20px; margin-top:10px; }
   .blink { animation:b 1s steps(1) infinite; } @keyframes b { 50% { opacity:0; } }
@@ -58,6 +63,27 @@
   <h2>&gt; VAULT BOY RADIO</h2>
   <p>Our station, hosted by Marlowe. Crew only: turn on Tailscale first.</p>
   <a class="btn" href="http://100.123.231.47:7700/listen">TUNE IN</a>
+
+  <h3 class="h3">&gt; FIRST TIME? GET ON THE AIR</h3>
+  <ol class="steps">
+    <li>Install the free Tailscale app on your phone or PC.</li>
+    <li>Sign in with your own Google, Microsoft or Apple account.</li>
+    <li>Tell Disco (on Discord or text) the email you signed in with.</li>
+    <li>Watch your email for Disco's invite and click Accept.</li>
+    <li>Turn Tailscale on, then hit TUNE IN.</li>
+  </ol>
+  <p class="small">No invite, no signal. The station only opens for people Disco shares it with, so the wasteland stays ours.</p>
+  <a class="btn" href="https://tailscale.com/download">GET TAILSCALE</a>
+
+  <h2>&gt; CREW PROJECTS</h2>
+  <p>Stuff the crew builds. Got something? Tell Disco and it goes up here.</p>
+  <div class="grid">
+    <div class="card"><b>NIGHTSHIFT</b>Disco's overnight helper for Jellyfin servers. Converts, sorts and grabs while you sleep.<br>
+      <a class="btn" href="https://kk7pnw-png.github.io/nightshift-jellyfin/">PROJECT PAGE</a>
+      <a class="btn" href="https://github.com/kk7pnw-png">DISCO ON GITHUB</a></div>
+    <div class="card"><b>MARINCOWBOY</b><span class="dimtxt">Your project here, Josh.</span></div>
+    <div class="card"><b>CHARLESH88</b><span class="dimtxt">Your project here, Charles. (Besides the Moon.)</span></div>
+  </div>
 
   <h2>&gt; LINKS &amp; TOOLS</h2>
   <a class="btn" href="https://docs.google.com/spreadsheets/d/1jtqJ6VQDSeSO1ec-Reo-sybQNBPuqceK6Nb3maMWvo4/edit">SPAWN TRACKER</a>
